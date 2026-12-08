@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistema de Biblioteca</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sistema de Biblioteca</h1>
+    <span id="connection" class="connection">Verificando API...</span>
+  </header>
+
+  <main>
+    <p id="feedback" class="feedback"></p>
+
+    <section>
+      <h2>Usuários <small id="user-counter"></small></h2>
+      <form id="user-form">
+        <input name="name" placeholder="Nome" required>
+        <input name="email" type="email" placeholder="E-mail" required>
+        <button type="submit">Cadastrar</button>
+      </form>
+      <div id="user-list"></div>
+    </section>
+
+    <section>
+      <h2>Livros <small id="book-counter"></small></h2>
+      <form id="book-form">
+        <input name="title" placeholder="Título" required>
+        <input name="author" placeholder="Autor" required>
+        <button type="submit">Cadastrar</button>
+      </form>
+      <div id="book-list"></div>
+    </section>
+
+    <section>
+      <h2>Empréstimos <small id="loan-counter"></small></h2>
+      <form id="loan-form">
+        <select id="user-select" name="userId" required></select>
+        <select id="book-select" name="bookId" required></select>
+        <button type="submit">Emprestar</button>
+      </form>
+      <div id="loan-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
