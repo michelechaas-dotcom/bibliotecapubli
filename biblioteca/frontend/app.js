@@ -1,5 +1,5 @@
 // Se publicar a API (ex.: Render), troque pela URL pública (sem barra final).
-const API_BASE_URL = "http://localhost:3000";
+const API_BASE_URL = "https://bibliotecapubli-1.onrender.com";
 
 const userForm = document.querySelector("#user-form");
 const bookForm = document.querySelector("#book-form");
